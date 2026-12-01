@@ -102,7 +102,7 @@ export default function App() {
       <main style={styles.content}>
         {activeTab === 'itguru' && (
           <iframe
-            src="https://yourusername.github.io/ITGuru"
+            src="https://ao-one.github.io/ITGuru"
             title="ITGuru Portal"
             style={styles.iframeView}
           />
@@ -110,7 +110,7 @@ export default function App() {
 
         {activeTab === 'adpagespace' && (
           <iframe
-            src="https://yourusername.github.io/Adpagespace"
+            src="https://ao-one.github.io/Adpagespace"
             title="Adpagespace Portal"
             style={styles.iframeView}
           />
@@ -118,7 +118,7 @@ export default function App() {
 
         {activeTab === 'webdev' && (
           <iframe
-            src="https://yourusername.github.io/WebDeveloper"
+            src="https://ao-one.github.io/WebDeveloper"
             title="Web Developer Portal"
             style={styles.iframeView}
           />
@@ -126,7 +126,7 @@ export default function App() {
 
         {activeTab === 'codecentral' && (
           <iframe
-            src="https://yourusername.github.io/CodeCentral"
+            src="https://ao-one.github.io/CodeCentral"
             title="CodeCentral Portal"
             style={styles.iframeView}
           />
